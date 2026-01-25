@@ -12,3 +12,4 @@
 
 ### Технологии:
 [cite_start]Python, Django, Django REST Framework, Gunicorn[cite: 3].
+zx
